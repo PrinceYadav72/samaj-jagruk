@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F7F5F0;
+  color: #12172B;
+}
+
+/* Signature element: a stamped "seal" ring used on verified items and the hero mark */
+.seal-ring {
+  position: relative;
+}
+.seal-ring::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border: 1px solid #B8895A;
+  border-radius: 9999px;
+  opacity: 0.55;
+}
+.seal-ring::after {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border: 1px dashed #B8895A;
+  border-radius: 9999px;
+  opacity: 0.3;
+}
+
+.hairline {
+  border-color: #DAD4C6;
+}
